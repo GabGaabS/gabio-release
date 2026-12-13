@@ -8,26 +8,55 @@ Gabio est un lecteur de films et de séries pour ordinateur, téléphone et tabl
 
 | Votre appareil | Fichier à choisir | Installation |
 | --- | --- | --- |
-| PC Windows 64 bits | [Windows 5.0.1 · EXE](https://github.com/GabGaabS/gabio-release/releases/download/v5.0.1/Gabio-Setup-5.0.1.exe) | [Guide Windows](#installer-sur-windows) |
+| PC Windows 64 bits | [Windows 6.0.1 · EXE](https://github.com/GabGaabS/gabio-release/releases/download/v6.0.1/Gabio-Setup-6.0.1.exe) | [Guide Windows](#installer-sur-windows) |
 | Android 13 ou plus récent | [Android 3.0.1 · ARM64](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-arm64-v8a.apk) pour la plupart des téléphones ou [APK universel](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-universal.apk) | [Guide Android](#installer-sur-android) |
 | Mac sous macOS 13 ou plus récent | Préversion 1.6.2 pour [puce Apple](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-arm64.zip) ou [Intel](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-x64.zip) | [Guide Mac](#installer-sur-mac) |
 | iPhone ou iPad | Préversion 1.6.2 avec signature personnelle. **Attendez sur iOS et iPadOS 17.** | [Guide AltStore Classic](#installer-sur-iphone-ou-ipad) |
 
-> [!IMPORTANT]
-> **Vous avez Windows 6.0.0 ?** Une erreur de numérotation a fait sauter une version. **5.0.1 est plus récente.** Fermez Gabio et installez le fichier EXE par-dessus votre version actuelle, même si Gabio se dit à jour. Conservez votre bibliothèque et vos réglages en laissant l’installation existante en place.
-
 > [!WARNING]
 > Sur **iOS 17 et iPadOS 17**, la préversion actuelle peut se fermer dès le lancement. Attendez la prochaine version, y compris pour une mise à jour. Les versions antérieures à 17 ne sont pas prises en charge.
 
-Les notes et fichiers officiels sont sur les pages [Windows](https://github.com/GabGaabS/gabio-release/releases/tag/v5.0.1), [Android](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.0.1) et [Apple](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.6.2). Le repère **Latest** de GitHub suit Windows. Le code de l’application reste privé.
+Les notes et fichiers officiels sont sur les pages [Windows](https://github.com/GabGaabS/gabio-release/releases/tag/v6.0.1), [Android](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.0.1) et [Apple](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.6.2). Le repère **Latest** de GitHub suit Windows. Le code de l’application reste privé.
 
 ## Installer sur Windows
 
-1. Cliquez sur **Windows 5.0.1 · EXE** ci-dessus. Il suffit de télécharger **Gabio-Setup-5.0.1.exe**. Les fichiers `.blockmap` et `latest.yml` servent aux mises à jour automatiques.
-2. Fermez Gabio s’il est ouvert. Dans **Téléchargements**, double-cliquez sur le fichier et suivez les étapes. Ouvrez ensuite Gabio depuis le menu **Démarrer**.
-3. Pour les prochaines versions, ouvrez **Paramètres → Mises à jour**.
+**Vous avez déjà Gabio 6.0.0 ou 5.0.1 ?** Ouvrez **Paramètres → Mises à jour → Rechercher une mise à jour**. Choisissez **Télécharger 6.0.1**, puis **Installer et relancer**. Vous pouvez passer directement à la 6.0.1 depuis les deux versions.
 
-**« Éditeur inconnu » ou « Windows a protégé votre ordinateur »**. L’installateur est sans signature Windows. [SmartScreen](https://learn.microsoft.com/fr-fr/windows/apps/package-and-deploy/smartscreen-reputation) peut donc afficher un avertissement. Vérifiez que le téléchargement vient de **GabGaabS/gabio-release**. Si vous avez un doute, si Windows détecte un logiciel malveillant ou si l’empreinte diffère de celle publiée, arrêtez l’installation.
+Si Gabio indique encore « Gabio est à jour », réessayez dans quelques minutes. Vous pouvez aussi installer le fichier ci-dessous par-dessus la version actuelle. Gardez votre installation pour conserver votre bibliothèque et vos réglages.
+
+### Première installation
+
+1. Cliquez sur **Windows 6.0.1 · EXE** ci-dessus. Il suffit de télécharger **Gabio-Setup-6.0.1.exe**. Les fichiers `.blockmap` et `latest.yml` servent aux mises à jour automatiques.
+2. Fermez Gabio s’il est ouvert. Dans **Téléchargements**, double-cliquez sur le fichier et suivez les étapes. Ouvrez ensuite Gabio depuis le menu **Démarrer**.
+
+### Si Windows affiche « Windows a protégé votre ordinateur »
+
+<img src="https://wiki.unil.ch/ci/uploads/images/gallery/2025-07/smartscreen1.png" alt="Fenêtre bleue SmartScreen avec le lien Informations complémentaires encadré" width="370">
+
+*Exemple de l’alerte SmartScreen en français, illustré par le [Centre informatique de l’Université de Lausanne](https://wiki.unil.ch/ci/uploads/images/gallery/2025-07/smartscreen1.png).*
+
+1. **Lisez le message.** Si Windows indique qu’un logiciel malveillant a été détecté, choisissez **Ne pas exécuter**. Gardez Microsoft Defender activé.
+2. Si le message indique seulement que l’application est inconnue, cliquez sur **Informations complémentaires** pour afficher le nom du fichier et l’éditeur. Pour cette version, le fichier attendu est **Gabio-Setup-6.0.1.exe**. L’éditeur peut être indiqué comme inconnu car l’installateur est sans signature Windows.
+3. Vérifiez que le fichier provient de la [publication officielle 6.0.1](https://github.com/GabGaabS/gabio-release/releases/tag/v6.0.1). Si vous avez confiance dans ce fichier et acceptez le risque, **Exécuter quand même** peut être proposé. En cas de doute, annulez. Si le bouton est absent, respectez le blocage de Windows. [À propos de SmartScreen chez Microsoft](https://learn.microsoft.com/fr-fr/windows/apps/package-and-deploy/smartscreen-reputation).
+
+<details>
+<summary>Vérifier le fichier téléchargé avec PowerShell</summary>
+
+Dans l’Explorateur, ouvrez le dossier contenant l’installateur. Faites un clic droit sur une zone vide et choisissez **Ouvrir dans le Terminal**. Dans PowerShell, collez cette commande et appuyez sur Entrée.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Gabio-Setup-6.0.1.exe
+```
+
+La colonne **Hash** doit correspondre à cette valeur pour la 6.0.1, sans tenir compte des majuscules.
+
+```text
+B3920B70A6F86B048911D378F2DD34DFFC7B3F0AA94C46AC43FD38D3747C1268
+```
+
+Si le résultat diffère, n’ouvrez pas le fichier.
+
+</details>
 
 ## Installer sur Android
 
@@ -37,6 +66,15 @@ Les notes et fichiers officiels sont sur les pages [Windows](https://github.com/
 4. Appuyez sur **Installer** ou **Mettre à jour**. Pour la suite, utilisez **Profil → Mises à jour**.
 
 **« Application non installée »**. Vérifiez la version d’Android, l’espace libre et le fichier choisi. Si une mise à jour est refusée, gardez votre installation et relevez le message exact. Désinstaller ou effacer les données peut supprimer la bibliothèque et les téléchargements.
+
+### Si Android affiche un avertissement
+
+Ces deux exemples montrent des parcours différents sur Android 13. Votre téléphone peut n’en afficher qu’un.
+
+<img src="assets/guide/android-installation-sources-inconnues.png" alt="Android affiche l’autorisation pour Chrome. Le bouton Autoriser depuis cette source est désactivé." width="235"> <img src="assets/guide/android-gabio-confirmation.png" alt="L’ouverture de l’APK de Gabio depuis Fichiers déclenche un avertissement avec Annuler et Continuer" width="235">
+
+- **Depuis le navigateur**. La première capture montre où se trouve l’autorisation. Vérifiez le nom du navigateur avant de la lui accorder. Après installation, vous pouvez la retirer dans **Paramètres → Applications → Accès spécial → Installation d’applis inconnues**.
+- **Depuis Fichiers**. La seconde capture apparaît à l’ouverture de l’APK officiel. Si vous n’êtes pas à l’origine du téléchargement ou si une menace est signalée, choisissez **Annuler**. Gardez Play Protect activé.
 
 ### Premier lancement sur Android
 
@@ -93,6 +131,21 @@ La [préversion 1.6.2](https://github.com/GabGaabS/gabio-release/releases/tag/ap
 - **Développeur non identifié** ou **Apple ne peut pas vérifier l’app**. Vérifiez la provenance du ZIP. Si vous avez confiance dans ce fichier et acceptez le risque, [Apple explique comment autoriser uniquement cette app](https://support.apple.com/fr-fr/102445) dans **Réglages Système → Confidentialité et sécurité → Ouvrir quand même**.
 - **App endommagée** ou **risque pour votre ordinateur**. N’ouvrez pas le fichier. Vérifiez la version de macOS et le modèle choisi. En cas d’alerte persistante, arrêtez l’installation. Ne désactivez pas les protections du Mac.
 
+<details>
+<summary>Comparer les deux alertes macOS</summary>
+
+**Vérification impossible.** macOS n’a pas pu vérifier l’application. Vérifiez son origine et le modèle de Mac choisi avant toute décision.
+
+<img src="https://cdsassets.apple.com/live/7WUAS350/images/macos/sequoia/locale/fr-fr/macos-sequoia-app-not-opened-could-not-verify-free-from-malware.png" alt="Alerte macOS indiquant qu’Apple ne peut pas vérifier l’application" width="310">
+
+**Logiciel malveillant bloqué.** Arrêtez l’installation et laissez le fichier dans la corbeille.
+
+<img src="https://cdsassets.apple.com/live/7WUAS350/images/macos/sequoia/locale/fr-fr/macos-sequoia-malware-blocked-and-moved-to-trash-app-not-opened-contains-malware-send-to-apple.png" alt="Alerte macOS indiquant qu’un logiciel malveillant a été bloqué" width="310">
+
+[Captures de l’assistance Apple](https://support.apple.com/fr-fr/102445). Les fenêtres utilisent un nom d’application d’exemple.
+
+</details>
+
 ## Installer sur iPhone ou iPad
 
 > **Sur iOS ou iPadOS 17, attendez un correctif.** La [préversion 1.6.2, build 17](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.6.2) peut se fermer dès le lancement. Ne l’installez pas, même pour une mise à jour. Les versions antérieures à iOS 17 ne sont pas prises en charge. Sur les systèmes plus récents, cette préversion reste expérimentale et n’a pas été validée sur appareil physique.
@@ -103,6 +156,15 @@ Le fichier IPA disponible sur GitHub n’est pas signé. [Apple exige une signat
 2. Dans le menu **AltServer**, choisissez **Install AltStore**, puis votre appareil. Ne communiquez jamais vos identifiants Apple à Gabio, sur GitHub ou dans une demande d’aide.
 3. **Sur l’iPhone ou l’iPad**, ouvrez **Réglages → Général → VPN et gestion de l’appareil** et autorisez uniquement votre propre profil. Si vous acceptez d’activer le [mode développeur](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device), ouvrez **Réglages → Confidentialité et sécurité → Mode développeur**, redémarrez et confirmez. Ce mode réduit certaines protections de l’appareil.
 4. Ouvrez ce guide dans Safari sur l’appareil. Touchez [Ajouter Gabio dans AltStore Classic](https://altstore.io/source/raw.githubusercontent.com/GabGaabS/gabio-release/main/altstore/gabio.json?app=io.gabio.apple), confirmez, puis installez **Gabio**. Si le lien ne s’ouvre pas, téléchargez [le fichier IPA pour iPhone et iPad](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-iOS-1.6.2-unsigned.ipa) dans **Fichiers**. Dans **AltStore → My Apps**, touchez **+** et sélectionnez ce fichier.
+
+<details>
+<summary>Reconnaître « Mode développeur requis » sur iPhone ou iPad</summary>
+
+<img src="https://f000.backblazeb2.com/file/help-testappio/2023/01/ios-16-developer-mode-0.png" alt="Exemple anglais de l’alerte iPhone Developer Mode Required" width="240">
+
+Cet [exemple de TestApp.io](https://help.testapp.io/faq/enable-developer-mode-ios/) affiche le nom d’une app de démonstration. Si vous voyez ce message pour votre installation personnelle, revenez à l’étape 3. Vous pouvez renoncer à l’installation si vous préférez garder ce mode désactivé. L’activer ne corrige pas le problème de démarrage de Gabio sur iOS 17.
+
+</details>
 
 ### Téléchargements en arrière-plan
 
@@ -122,14 +184,14 @@ Sur iPhone et iPad, iOS peut suspendre le transfert lorsque vous quittez Gabio o
 | « Métadonnées torrent indisponibles dans le délai imparti » | Gabio n’a pas reçu à temps la liste des fichiers de cette source. Réessayez ou choisissez une autre source sans fermer l’application. |
 | La vidéo charge indéfiniment | Sur Windows, choisissez **Changer de source** pendant le chargement. Le nombre de personnes connectées ne garantit pas la disponibilité du passage demandé. |
 | Le son continue mais l’image se fige | Notez le minutage et le dernier geste effectué. Essayez une résolution plus basse ou une autre source. Consultez le dernier incident dans **Diagnostic et signalement**. |
-| Les sous-titres manquent après une coupure | Sur Android 3.0.1, laissez le menu ouvert au retour du réseau ou touchez **Réessayer**. Sur Windows 5.0.1, relancez la recherche dans le menu des sous-titres. |
+| Les sous-titres manquent après une coupure | Sur Android 3.0.1, laissez le menu ouvert au retour du réseau ou touchez **Réessayer**. Sur Windows 6.0.1, relancez la recherche dans le menu des sous-titres. |
 | La lecture hors connexion s’interrompt | Vérifiez que le téléchargement est terminé. Avec un cache partiel, la suite peut nécessiter une connexion. |
 | Mon ami rejoint la salle sans voir la vidéo | Vérifiez que vous avez choisi le même épisode et que chacun peut lire sa source sur son appareil. |
 | Le rapport reste sans confirmation | Conservez une copie locale du diagnostic et le code affiché. Vérifiez la connexion avant de réessayer. |
 
 ## Signaler un problème
 
-Sur **Windows 5.0.1**, ouvrez **Paramètres → Diagnostic et signalement**. Sur **Android 3.0.1**, allez dans **Profil → Diagnostic et signalement**.
+Sur **Windows 6.0.1**, ouvrez **Paramètres → Diagnostic et signalement**. Sur **Android 3.0.1**, allez dans **Profil → Diagnostic et signalement**.
 
 - Pour garder une copie, choisissez **Voir et enregistrer le diagnostic** sur Windows ou **Enregistrer le diagnostic** sur Android. Les journaux détaillés peuvent contenir des informations personnelles. Relisez le fichier avant de le partager.
 - Pour demander de l’aide, choisissez **Signaler un problème**. Décrivez le dernier geste, ce que vous avez observé et le code d’erreur. Évitez les mots de passe, les codes privés et les liens de configuration d’addons.
