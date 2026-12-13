@@ -1,482 +1,122 @@
-# Gabio — downloads and installation
+# Gabio downloads and setup
 
-[Guide d’installation en français](README.md)
+[Lire le guide en français](README.md)
 
-Gabio has stable releases for Windows and Android. The iPhone, iPad and Mac
-versions are in preview. Application source code remains private.
+Gabio is a movie and series player for computers, phones and tablets. Resume a video, track new episodes or watch with friends. Each person plays their own copy while the room keeps playback in sync.
 
-## Contents
+> [!WARNING]
+> **iOS 17 and iPadOS 17 users should wait.** The current Apple preview, 1.6.2 (build 17), can close as soon as it starts. Skip this installation or update on version 17. Earlier systems are unsupported. On newer systems, this preview remains experimental.
 
-- [Latest iPhone/iPad IPA and all downloads](#latest-iphone--ipad-version)
-- [Choose French or English](#choose-french-or-english)
-- [Install and update on Windows](#install-on-windows)
-- [Install and update on Android](#install-on-android)
-- [First Android launch: name, addons and sync](#first-launch-on-android)
-- [Install and update on iPhone/iPad with AltStore](#install-on-iphone-or-ipad)
-- [Install and update on Mac](#install-on-mac)
-- [Security alerts and troubleshooting](#security-alerts-and-troubleshooting)
-- [Apple beta checks and limitations](#apple-beta-checks-and-limitations)
+**Already using Windows 6.0.0?** The release number jumped ahead by mistake. **5.0.1 is the newer Windows release.** [Install it manually](#install-on-windows) over your existing copy to keep your library and settings.
 
-## Latest iPhone / iPad version
+## Downloads
 
-**Gabio 1.6.2 — build 17**:
-[download the latest universal IPA, Gabio-iOS-1.6.2-unsigned.ipa](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-iOS-1.6.2-unsigned.ipa).
-The same IPA supports both iPhone and iPad, starting with iOS/iPadOS 17.0.
-
-[Add Gabio to AltStore Classic](https://altstore.io/source/raw.githubusercontent.com/GabGaabS/gabio-release/main/altstore/gabio.json?app=io.gabio.apple) ·
-[Apple beta release notes](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.6.2) ·
-[SHA-256 checksums](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/SHA256SUMS-Apple.txt)
-
-| Platform | Download | Installation |
+| Device | File to download | Guide |
 | --- | --- | --- |
-| Windows | [Latest stable release](https://github.com/GabGaabS/gabio-release/releases/latest): `Gabio-Setup-…exe` | Run the installer. Install updates over your existing app. The installer is currently unsigned. |
-| Android | **3.0.0 (code 44)**: [ARM64 APK](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.0/Gabio-Android-3.0.0-arm64-v8a.apk) · [Universal APK](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.0/Gabio-Android-3.0.0-universal.apk) | Allow installation from your chosen browser, then install over Gabio. Android 13 minimum; a new production key and the official update signing lineage. |
-| iPhone / iPad | [IPA 1.6.2, build 17](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-iOS-1.6.2-unsigned.ipa) | [AltStore guide](#install-on-iphone-or-ipad); personal signing is required. |
-| Apple Silicon Mac | [1.6.2 ARM64 ZIP](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-arm64.zip) | [Mac guide](#install-on-mac), macOS 13 or later. |
-| Intel Mac | [1.6.2 Intel/x64 ZIP](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-x64.zip) | [Mac guide](#install-on-mac), macOS 13 or later. |
+| Windows | [5.0.1 installer](https://github.com/GabGaabS/gabio-release/releases/download/v5.0.1/Gabio-Setup-5.0.1.exe) | [Windows](#install-on-windows) |
+| Android 13 or later | [3.0.1 ARM64 APK](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-arm64-v8a.apk) for most phones or [3.0.1 universal APK](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-universal.apk) if unsure | [Android](#install-on-android) |
+| Mac with macOS 13 or later | Preview 1.6.2 for [Apple silicon](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-arm64.zip) or [Intel](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-x64.zip) | [Mac](#install-on-mac) |
+| iPhone or iPad | [Preview 1.6.2, build 17](#install-on-iphone-or-ipad) requires personal signing. **Skip on iOS or iPadOS 17.** | [AltStore Classic](#install-on-iphone-or-ipad) |
 
-## Choose French or English
+[Play your first video](#play-your-first-video) · [Pick up where you left off](#pick-up-where-you-left-off) · [Watch together](#watch-together) · [Troubleshooting](#troubleshooting) · [Report a problem](#report-a-problem)
 
-**Windows** supports both languages. Open **Paramètres → Langue de
-l’interface → Français / English** and select English. Once changed, the path
-is **Settings → Interface language**.
-
-The choice is saved on this device. Your library, history, addons and saved
-files are retained. Audio and subtitle languages have separate settings;
-catalogue titles, descriptions and track names keep the text provided by
-their source.
-
-**Android 3.0.0** also supports both languages. Open **Profil → Langue de
-Gabio → Français / English** and select English. The English path is **Profile
-→ Gabio language**. The choice is retained after closing and updating the app.
-
-**Mac 1.6.2** supports French / English. Open **Settings → Interface
-language** (**Paramètres → Langue de l’interface** with French selected).
-The choice is retained after closing and updating. Changing it during playback
-preserves the video, position, tracks, volume and calibration.
-
-**iPhone/iPad 1.6.2/build17** offers French / English through **Profile → App language**. Catalog titles, audio and subtitle languages remain separate.
-
-To check for a new Apple version inside Gabio, open **Profile → Updates → Check for Updates** on iPhone/iPad or **Settings → Updates → Check for Updates** on Mac. An available update offers **Open AltStore** on mobile or **Download for Mac**; **Later** dismisses the notice. Installation remains **manual** and preserves data when you replace the existing app.
-
-Under **My friends devices**, a temporary code valid for three minutes explicitly associates another device with the same friends identity. Each device keeps its own access; this code does not replace the Sync secret.
-
-<details>
-<summary>Gabio Windows 4.0 screenshot: choosing English</summary>
-
-Actual Electron interface from the published build, using a test profile
-without personal data. English is saved and retained after restarting.
-
-<img src="assets/install/windows-language-en.png" alt="Gabio Windows settings with English selected" width="800">
-
-</details>
-
-<details>
-<summary>Gabio Android 2.0 screenshot: the English profile</summary>
-
-Actual published APK on an isolated emulator with text at 200%. The
-default profile shows no personal account or history.
-
-<img src="assets/install/android-language-en.png" alt="Gabio Android profile in English with text at 200 percent" width="360">
-
-</details>
+Use the [Windows](https://github.com/GabGaabS/gabio-release/releases/tag/v5.0.1), [Android](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.0.1) or [Apple](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.6.2) release page for notes and files. GitHub’s **Latest** label follows Windows. The application source code is private.
 
 ## Install on Windows
 
-### First installation
+1. Download **Gabio-Setup-5.0.1.exe** from the table above. Gabio uses the `.blockmap` and `latest.yml` files for automatic updates. You only need the EXE.
+2. Close Gabio if it is running. Open the installer, follow the prompts and launch Gabio.
+3. For an update, install over your existing copy. Keep your app data. If you have 6.0.0, use the EXE even if the updater says you are up to date. For future releases, use **Settings → Updates**.
 
-1. On your Windows PC, open the [latest stable release](https://github.com/GabGaabS/gabio-release/releases/latest).
-2. Under **Assets**, download **Gabio-Setup-…exe**. The `.blockmap` and `latest.yml` files belong to the updater; they are not installers.
-3. Open the EXE, follow the installer and launch Gabio.
-
-**The Windows installer is currently unsigned**: Gabio does not have a Windows
-code-signing certificate. Your browser or Windows may show an unrecognized app,
-unknown publisher or “Windows protected your PC” warning. These are possible
-signature/reputation warnings, not a guarantee that a file is safe.
-[Microsoft explanation](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation).
-
-After checking that the file comes from **GabGaabS/gabio-release** and matches
-the checksum in its release notes, **More info → Run anyway** allows that
-installation if SmartScreen offers it. This option may be unavailable on a
-managed PC or under Smart App Control. Do not assume a malware detection is
-just a signing warning; keep the exact message for troubleshooting.
-
-### Update on Windows
-
-Gabio checks its update channel at startup and announces new versions. In the
-update window, select **Download**, then **Install and restart**. You can also
-open **Settings → Updates → Check for an update**, then **Restart and install**.
-With the French interface, the same controls are **Télécharger**, **Installer
-et relancer**, and **Paramètres → Mises à jour → Rechercher une mise à jour →
-Redémarrer et installer**.
-
-If the built-in updater fails, download the new EXE using the same stable-release
-link and install over Gabio. **Do not uninstall Gabio** for a normal update:
-your library, history, settings and saved downloads should be kept. The new
-installer may show the same signing warnings.
-
-<details>
-<summary>Gabio screenshot: Windows updates</summary>
-
-French interface, captured using a test profile without personal data.
-
-<img src="assets/install/windows-updates.png" alt="Gabio Windows update settings" width="800">
-
-</details>
+The installer is unsigned. [Windows SmartScreen](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation) may show an unknown publisher warning. Check that you downloaded from **GabGaabS/gabio-release** and compare the file with the checksum in the release notes when provided. Stop if Windows detects malware or the checksum differs.
 
 ## Install on Android
 
-### First installation
+1. Check **Settings → About phone → Android version**. Gabio 3.0.1 (build 45) requires Android 13 or later.
+2. Download one APK from the table. On most phones, choose **ARM64**. If your device is incompatible with that file, try the **universal APK**.
+3. Open the APK from **Downloads**. If prompted, [allow this browser or file manager to install apps](https://support.google.com/pixelphone/answer/7391672?hl=en). Confirm **Install** or **Update**. You can turn that permission off afterwards.
 
-Android **13 or later** is required for both APKs. Open the
-[Android 3.0.0 stable release (code 44)](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.0.0) on your phone/tablet.
-Direct downloads: [ARM64 APK](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.0/Gabio-Android-3.0.0-arm64-v8a.apk) · [Universal APK](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.0/Gabio-Android-3.0.0-universal.apk).
+The official APK is signed and distributed outside Google Play. Keep Play Protect enabled. If Android rejects the update, keep the exact message and filename. Avoid uninstalling or clearing app data. For later versions, check **Profile → Updates**.
 
-1. Download the **ARM64 APK** for most recent phones. If its architecture is incompatible or you are unsure, use the larger **universal APK**. The x86/x64 builds mainly serve emulators.
-2. Open the APK from your browser’s downloads or a file manager.
-3. If Android asks, open **Settings → Allow from this source** for that browser/file manager, return to the APK and select **Install**. Labels vary between manufacturers. You can revoke this source permission afterwards.
-4. Open Gabio from your home screen.
+## Start using Gabio
 
-Android may warn about installing an unknown app or offer a Play Protect scan
-because the APK comes from outside Google Play. **Gabio’s APK is signed**, using
-a new production key since 2.5.1 and an official signing lineage for updating
-historical installations on Android 13 and later. It is not distributed or
-validated by Google Play. An Android warning should therefore
-not be described as the total absence of a signing certificate.
-[Install from another source](https://support.google.com/pixelphone/answer/7391672?hl=en),
-[Play Protect warning guidance](https://developers.google.com/android/play-protect/warning-dev-guidance).
+The examples below show Windows 5.0.1 and Android 3.0.1 with sample titles. The screenshots use French. To switch to English, open **Paramètres → Langue de l’interface** on Windows or Mac, **Profil → Langue de Gabio** on Android, or **Profile → App language** on iPhone and iPad. Audio and subtitle preferences are separate.
 
-If protection blocks installation, keep the exact message and APK filename.
-Do not globally disable Play Protect or device security to bypass an unknown
-diagnosis.
+On a new Android installation, choose a display name for rooms. You can skip the addon and sync steps. To return to setup, use **Profile → Review initial setup**.
 
-### First launch on Android
+### Play your first video
 
-On first launch, an optional guide introduces playback, the library and rooms. You can skip the guide and reopen it from your profile.
+1. Open **Discover** or search by title. Select a poster. For a series, choose a season and episode.
+2. Choose a **source**, the specific copy that will play. A title can be listed even if no provider has a playable copy. If the list is empty, check **Addons** and enable a provider you trust. Use content you have permission to watch.
+3. Start playback. Use the audio and subtitle menus to choose tracks. A subtitle marked **SDH** also describes sounds and speakers.
 
-Follow these steps to set up Gabio on a new device.
+<img src="assets/guide/gabio-fiche.png" alt="Windows title page showing where to choose a source and invite a friend" width="800">
 
-1. Choose the **name** shown when you watch with friends, then select **Continue**.
-2. Choose addons from **ThePirateBay+**, **OpenSubtitles v2** and **Torrentio**
-   with CAM releases excluded. Select **Install selected addons** to confirm
-   their addition, or **Continue to my devices** to skip this step. Existing
-   addon configurations are kept, including disabled addons.
-3. **Sync is optional**. To share your name, library and playback progress,
-   select **Sync with my devices**. On your already-configured PC, open
-   **Profile and sync → Show code**, then enter that private code only in
-   the phone’s Gabio form. Your library is merged; videos stay on each device.
-   You can also finish with **Explore Gabio** without pairing.
+### Pick up where you left off
 
-If the PC has no chain yet, select **Create a private chain** and wait for
-sync confirmation before sharing its code. On the phone, a **pending** pairing
-means the exchange is not confirmed yet: use **Sync now** and keep the displayed
-message if the chain is still missing. Never share this code in a public room.
+Select a poster under **Continue watching** to resume. Gabio can reuse the previous source if it is still cached. When you need a copy for a trip, choose the offline download option where available and check **Downloads** before leaving. Temporary playback cache can expire.
 
-**Set up later** closes the assistant. It will not appear automatically again,
-including after interruption, closing or an update. Updating an installation
-you have already used keeps its data and does not open the assistant.
-To open it yourself later, use **Profile → Review initial setup**.
+Open **Library → Followed series** to see announced dates and episode titles. The bell switches alerts on or off for that series. A broadcast date can appear before a source is available.
 
-<details>
-<summary>Android 2.0.2 screenshot: optional device sync</summary>
+<img src="assets/guide/android-decouvrir.png" alt="Discover on Android with a selection of posters" width="300"> <img src="assets/guide/android-bibliotheque.png" alt="Android library with posters and viewing progress" width="300">
 
-Actual release APK on an isolated emulator with text at 200%. No personal
-name, pairing code or user library is displayed.
+<img src="assets/guide/gabio-series.png" alt="Windows library with upcoming episodes and a bell for each series" width="800">
 
-<img src="assets/install/android-onboarding-sync-en.png" alt="Gabio Android setup: optional sync with other devices in English" width="360">
+To continue on another device, use **Settings → Profile and synchronization** on Windows or **Profile → Sync** on Android. Enter the private pairing code only on your own devices. Sync can share your library and progress. Video files stay on the device where you saved them.
 
-</details>
+### Watch together
 
-### Update on Android
+1. On Home or a title page, select the two-person icon labelled **Watch together**.
+2. Select **Create a room**. Share the **room code** privately with your friend. Keep your device pairing and Sync codes to yourself.
+3. Your friend selects **Watch together → Join with a code**. Each of you chooses a source for the same movie or episode. The room synchronizes playback controls. Each device plays its own copy.
 
-In Gabio 2.0 with English selected, open **Profile → Updates**, then **View
-update** when offered. With the French interface, use **Profil → Mises à jour →
-Voir la mise à jour**. Download and open the new APK, then confirm
-**Update / Install** over the existing app. Android still requires installation
-confirmation; Gabio does not silently install APKs.
+<img src="assets/guide/gabio-ensemble.png" alt="Windows Watch together menu with separate options to create or join a room" width="800">
 
-<details>
-<summary>Gabio screenshot: updates in the Android profile</summary>
+## Troubleshooting
 
-French interface on an emulator, using a test profile without personal data.
+| What happened | What to try |
+| --- | --- |
+| A title has no sources | Check that your addon is enabled and configured. Retry the search on the title page if a provider timed out. |
+| A video is still loading | On Windows, select **Change source** while it opens. For a torrent, a peer must have the pieces you need. Try a different source if the first one stalls. |
+| The picture freezes while audio continues | Note the playback time and whether seeking triggered it. Try a different source or a lower resolution. Check the last incident in **Diagnostics and reports**. |
+| Subtitles stopped loading after a network interruption | On Android 3.0.1, keep the subtitle menu open when the connection returns or tap **Retry**. On Windows 5.0.1, restart the search from the subtitle menu. |
+| A downloaded video stops offline | Check whether the download finished. A partially cached copy may need a connection for the next segment. |
+| A friend is in the room but sees no video | Check that both devices selected the same episode and that each can open its own source. |
 
-<img src="assets/install/android-updates.png" alt="Gabio Android profile and update status" width="360">
+### Report a problem
 
-</details>
+On **Windows 5.0.1**, go to **Settings → Diagnostics and reports**. On **Android 3.0.1**, use **Profile → Diagnostics and reports**.
 
-Keep the same official channel and do not uninstall Gabio. The official signing
-lineage connects the old and new signing identities to update the app without
-erasing data on Android 13 and later. The 2.5.0 → 2.5.1 update was verified on S24+
-without uninstalling, with library and resume entries visible. On Android 8–12,
-keep your current version: the 3.0.0 APKs require Android 13 or later. For a
-signature conflict or “App not installed”, check the Android version, official
-APK origin and architecture, then report the message before deleting any data.
+- To keep a local copy, use **Preview and save diagnostics** on Windows or **Save diagnostics** on Android. Review the file before sharing it. Detailed local logs may contain personal information.
+- To contact the team, select **Report a problem**. Choose a category, describe what you did and include any error code. Leave out passwords, room codes, Sync codes, private addon links and personal details.
+- Device details are optional and off by default. Select the checkbox only if you want to include them in this report. Choose **Prepare preview** and read the contents. To send, confirm your consent and press the send button. You can close the preview without sending anything.
 
-## Install on iPhone or iPad
-
-### Receive app updates through AltStore
-
-After setting up AltStore Classic with the steps below, open this README in
-Safari on your iPhone/iPad and tap **[Add Gabio to AltStore Classic](https://altstore.io/source/raw.githubusercontent.com/GabGaabS/gabio-release/main/altstore/gabio.json?app=io.gabio.apple)**.
-Confirm the source and open Gabio’s listing in **Browse**.
-
-If the link does not open, find **Sources → +** in AltStore (through **Browse**
-or the Sources tab, depending on your version), then paste this full address:
-
-```text
-https://raw.githubusercontent.com/GabGaabS/gabio-release/main/altstore/gabio.json
-```
-
-AltStore can download Gabio and offer new versions under **My Apps → Update**.
-AltServer must be reachable to sign and install an update. **Refresh All renews
-the signature**; it is different from downloading a new app version. New
-versions are detected automatically; silent installation without a computer is
-not promised. [Official update behaviour](https://faq.altstore.io/developers/updating-apps).
-
-If Gabio was installed from an IPA, keep the same Apple account and install
-over it. Do not uninstall the app to add the source. Adding this source still
-needs a device check; manual IPA import remains available.
-
-### 1. Prepare your computer and device
-
-Use **AltStore Classic** with **AltServer**. A free personal Apple account is
-enough; no paid Apple developer membership is required for this installation.
-The downloaded unsigned IPA must be signed by AltStore before it can launch.
-
-On Windows, install [AltServer](https://altstore.io/), iTunes and iCloud following
-the [official Windows setup guide](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows).
-It recommends Apple’s iTunes/iCloud builds and explains a separate option for
-Microsoft Store iCloud. Check existing tools before replacing them.
-
-On a Mac used to install the iPhone/iPad app, follow the [official Mac AltServer
-guide](https://faq.altstore.io/altstore-classic/how-to-install-altstore-macos).
-This is separate from installing Gabio’s desktop Mac app, which does not use AltStore.
-
-Start AltServer, connect your unlocked device by USB and accept **Trust this
-computer** on the device. To refresh without a cable later, enable Wi-Fi syncing
-for that device in iTunes/Finder.
-
-<details>
-<summary>Official screenshot: Wi-Fi syncing in iTunes</summary>
-
-![Wi-Fi syncing option in iTunes, referenced by AltStore](https://2606795771-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAfe8qEztjcTjsjjaMBY2%2Fuploads%2F4dRni50KcazyhrMl8W5B%2F002_sync-iphone-over-wifi-1999751-0242f5c1b2814ecaac3b49815c365c59.webp?alt=media&token=fffc8731-7b18-41d0-8ec5-1bacb54964d7)
-
-</details>
-
-### 2. Install AltStore Classic
-
-From AltServer’s tray/menu-bar icon, choose **Install AltStore → your device**.
-Enter your Apple account directly in AltServer.
-
-On the iPhone/iPad, trust the personal profile under **Settings → General →
-VPN & Device Management**. Enable **Settings → Privacy & Security → Developer
-Mode**, then confirm the required restart. Labels vary with iOS/iPadOS.
-[Official procedure](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows).
-
-<details>
-<summary>Official screenshot: where to find Developer Mode</summary>
-
-![Developer Mode under Privacy & Security, 9to5Mac image referenced by AltStore](https://2606795771-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAfe8qEztjcTjsjjaMBY2%2Fuploads%2FWSvXhUTj8UZyGd1ex652%2FFcejvMRXgAE8k3R.jpg?alt=media&token=5e380cd0-be4e-406a-914b-8fa0519e1196)
-
-Credit: 9to5Mac, via AltStore’s documentation.
-
-</details>
-
-### 3. Install Gabio manually if needed
-
-In Safari on your device, download [**Gabio-iOS-1.6.2-unsigned.ipa**](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-iOS-1.6.2-unsigned.ipa) and keep it in
-Files. In **AltStore Classic → My Apps → +**, select that IPA. AltServer must
-remain reachable over USB or the same Wi-Fi network. Launch Gabio after signing
-and installation. The Mac ZIP files cannot be installed on an iPhone/iPad.
-
-If you downloaded the IPA on Windows, hold **Shift** while clicking AltServer’s
-tray icon and choose **Sideload .ipa…**, then your device and the Gabio IPA.
-Enter your account directly in AltServer if asked.
-[AltServer release notes](https://faq.altstore.io/release-notes/altserver).
-
-<details>
-<summary>Official screenshot: + and Refresh All in My Apps</summary>
-
-![My Apps in AltStore, with + and Refresh All](https://2606795771-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAfe8qEztjcTjsjjaMBY2%2Fuploads%2FjOsIEAup3VgdtS16v6bb%2FIMG_3952.jpeg?alt=media&token=e2f71fab-9603-452b-a4b1-249b0539e7da)
-
-Image from the [AltStore documentation](https://faq.altstore.io/altstore-classic/your-altstore).
-The pictured apps are official examples; Gabio will appear in your list.
-
-</details>
-
-### 4. Renew the signature and update Gabio
-
-With a free account, apps expire after **seven days** and AltStore occupies one
-of the **three active-app slots**. Keep AltServer running and use **My Apps →
-Refresh All** before expiry. Automatic renewal depends on the computer and
-network being available. [Limits and renewal](https://faq.altstore.io/altstore-classic/your-altstore).
-
-For a new Gabio version, use **Update** from the source or import the new IPA
-with **the same Apple account** over the existing app. Do not uninstall Gabio to
-renew its signature. If AltStore expires, AltServer can reinstall it over the
-existing installation. [AltServer explanation](https://faq.altstore.io/altstore-classic/altserver).
-
-For **Could not find AltServer**, check the computer is awake, AltServer is
-running and USB/Wi-Fi is connected. [Troubleshooting](https://faq.altstore.io/altstore-classic/troubleshooting-guide).
-
-These official screenshots show older interfaces and are reference points.
-Installing and updating Gabio through AltStore has been confirmed on the test
-iPad; the iPhone procedure still needs a physical check. Never send your Apple
-credentials through GitHub, Gabio or chat.
-
-### Background transfers
-
-On iOS/iPadOS 26+, Gabio can request continued active transfers with visible
-progress and cancellation that preserves downloaded files. This option remains
-under validation; iOS may refuse or interrupt it. Keep Gabio open if unavailable.
-
-AltStore can change the app’s identifier during signing. Background-task
-identifiers may need a local IPA preparation matching **the already-installed
-Gabio app**. That preparation changes only the task manifest, not application
-code. A prepared build3 update was checked and installed successfully; long
-transfers remain untested. This preparation is optional for playback and
-downloads while keeping the app open. Keep the existing installation and account.
+The team receives submitted reports privately. Reports are scheduled for deletion after 30 days. Keep the receipt reference if you need to follow up.
 
 ## Install on Mac
 
-**Gabio Mac 1.6.2 — prerelease**: [release notes](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.6.2) ·
-[SHA-256 checksums for both ZIP files](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/SHA256SUMS-Apple.txt).
-This Apple prerelease combines the iPhone/iPad 1.6.2/build17 IPA with the two retained Mac 1.6.2 ZIP files. The previously published standalone macos-v1.1.0 release remains available.
+The [1.6.2 preview](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.6.2) requires macOS 13 or later. It is locally signed and has no Apple notarization. This build has not been run on a Mac for validation.
 
-Check the ZIP filename and SHA-256 checksum before opening it:
+1. Open **Apple menu → About This Mac**. If you see **Chip** followed by Apple M1, M2 or another Apple chip, choose [Apple silicon](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-arm64.zip). If **Processor** lists Intel, choose [Intel](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-x64.zip). [Apple’s identification guide](https://support.apple.com/en-us/116943) shows where to look.
+2. Open the ZIP in **Finder → Downloads**. Drag **Gabio.app** into **Applications**. For updates, quit Gabio first and replace the app. Keep the data folders.
+3. Open **Applications → Gabio**. Check **Settings → Updates** for later versions.
 
+If macOS cannot verify the developer, check where the ZIP came from and compare its [SHA-256 checksum](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/SHA256SUMS-Apple.txt). Read [Apple’s guidance for opening downloaded apps](https://support.apple.com/en-us/102445). If macOS says the app is damaged or may harm your computer, stop and keep Mac security protections enabled.
 
+## Install on iPhone or iPad
 
-### 1. Choose your download
+> [!WARNING]
+> **Do not install or update to 1.6.2 on iOS 17 or iPadOS 17.** The app can quit at launch. Renewing the signature will not fix this issue. Older systems are unsupported. This preview has not been validated on a physical iPhone or iPad.
 
-Open **Apple menu  → About This Mac**:
+On newer systems, the preview requires personal signing. You need a computer, a USB cable and your Apple Account. AltStore Classic can sign the unsigned IPA using AltServer.
 
-- **Apple chip M1, M2, M3, M4…**: [Gabio 1.6.2 Apple Silicon / ARM64](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-arm64.zip).
-- **Intel processor**: [Gabio 1.6.2 Intel / x64](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-x64.zip).
+1. Follow the AltStore Classic instructions for [Windows](https://faq.altstore.io/altstore-classic/how-to-install-altstore-windows) or [Mac](https://faq.altstore.io/altstore-classic/how-to-install-altstore-macos). Start **AltServer**, connect the unlocked device by USB and confirm that you trust your computer.
+2. From the AltServer menu, choose **Install AltStore**, then your device. Keep Apple credentials out of Gabio, GitHub and support messages.
+3. In **Settings → General → VPN & Device Management**, trust only your own profile. AltStore requires [Developer Mode](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device), which reduces some device protections. If you accept this, enable it in **Settings → Privacy & Security**, restart and confirm.
+4. Open this page in Safari and [add Gabio to AltStore Classic](https://altstore.io/source/raw.githubusercontent.com/GabGaabS/gabio-release/main/altstore/gabio.json?app=io.gabio.apple). Confirm and install Gabio. If the link fails, download the [unsigned IPA for iPhone and iPad](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-iOS-1.6.2-unsigned.ipa) to **Files**. In **AltStore → My Apps**, tap **+** and select that file.
 
-macOS **13 or later** is required. Mac ZIP files contain the desktop application;
-the IPA belongs to iPhone/iPad. Installing the Mac desktop app does not require
-AltStore or an Apple account.
+With a free Apple Account, [the profile expires after seven days](https://developer.apple.com/support/compare-memberships/). Before then, open [AltStore → My Apps → Refresh All](https://faq.altstore.io/altstore-classic/your-altstore). For updates, use the same account and install over Gabio. If AltStore cannot find AltServer, keep your computer awake and AltServer open, then reconnect by USB or check that Wi-Fi sync is enabled on the same network. [AltStore troubleshooting](https://faq.altstore.io/altstore-classic/troubleshooting-guide)
 
-### 2. Install and open Gabio
+### Background transfers
 
-1. Download the ZIP for your architecture.
-2. Double-click the ZIP in **Finder → Downloads** to extract it.
-3. Move **Gabio.app** to **Applications**, then open it there.
-4. Confirm the first-launch prompt if macOS asks.
-
-Gabio currently uses an **ad hoc signature**, without an Apple Developer ID or
-notarization. If macOS blocks it as an unidentified developer, after attempting
-to open it, go to **System Settings → Privacy & Security → Open Anyway**, then
-confirm **Open**. This exception applies to that app.
-[Official Apple procedure](https://support.apple.com/en-us/102445).
-
-<details>
-<summary>Official Apple screenshot: allow first launch</summary>
-
-![Réglages Système et bouton Ouvrir quand même, capture Apple](https://cdsassets.apple.com/live/7WUAS350/images/macos/sequoia/locale/fr-fr/macos-sequoia-system-settings-privacy-and-security-open-app-anyway.png)
-
-The reference screenshot uses French; **Ouvrir quand même** means **Open Anyway**.
-
-</details>
-
-For a damaged archive/app message, download the ZIP again and compare it with
-[SHA256SUMS-Apple.txt](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/SHA256SUMS-Apple.txt). Keep the exact message if it persists; do
-not disable macOS security globally.
-
-### 3. Update on Mac
-
-Mac updates are **manual** in this beta. Return to this README, download the new
-ZIP for your architecture, quit Gabio, extract it and replace only **Gabio.app**
-in Applications. Keep your Gabio data and saved files; deleting them is not
-necessary.
-
-The Apple channel describes the latest available version. Mac compares versions: an older installation can offer 1.6.2, then reports current for that same version. Installation remains manual; use the ZIP for your architecture.
-
-### 4. Start using Gabio
-
-Open **Addons** directly in the sidebar to configure your sources, then choose
-a title/version in **Découvrir** (Discover) or **Recherche** (Search). Rooms and
-the remote require Internet; each
-device plays its own video. Saved files can be played offline. Grant local
-network permission when using a local-network feature offered by Gabio.
-
-### 5. Use installed addons on Mac
-
-In **Addons**, open the provider’s configuration when required, then confirm
-adding its configured manifest. In **Discover → Your addon catalogs**,
-choose its catalog, complete the required fields and click **Show catalog**.
-**Show more** loads the next page when the provider offers several pages.
-
-Mac 1.6.2 handles compatible movie, series and anime catalogs, their filters and
-searches, metadata and episodes using the addon’s own identifiers, and the
-streams and subtitles it supplies. Tracks embedded in the file remain available
-in the player. When an addon returns an external playback website, Gabio offers
-to open that website.
-
-Titles with an addon-specific identity remain available for solo playback;
-their local progress is not shared through Sync. Some HLS/DASH sources requiring
-headers on their segments are explicitly refused: choose another source instead.
-
-Legacy JSON-RPC transports cannot be installed. An unavailable or misconfigured
-addon, or one returning an unsupported format, can still fail: adding it does
-not guarantee every feature of its service. Provider errors remain visible;
-not every addon in the shop has been validated with real playback. DRM services,
-specific video platforms and special formats do not become supported merely by
-adding an addon.
-
-<details>
-<summary>Gabio screenshot: settings on Mac</summary>
-
-Gabio 0.1.0, French interface on the Mac used to build and test the app.
-
-<img src="assets/install/mac-settings.png" alt="Gabio Mac settings and subtitle appearance" width="800">
-
-</details>
-
-## Security alerts and troubleshooting
-
-| Platform | Possible alert and reason | What to check |
-| --- | --- | --- |
-| Windows | Unknown publisher / SmartScreen reputation: no Windows signing certificate. | Official origin and checksum; allow this file only if that option is offered. |
-| Android | Unknown source / Play Protect scan: installed outside Google Play, with a production key and the official update signing lineage. | APK architecture, version and origin; permission for your chosen browser. |
-| iPhone/iPad | Untrusted personal profile, Developer Mode disabled, missing AltServer or expired signature. | Profile, Developer Mode, AltServer connection and **Refresh All** within seven days. |
-| Mac | Unidentified developer: ad hoc signature, no Developer ID/notarization. | Correct ZIP architecture and checksum, then the local **Open Anyway** exception. |
-
-For persistent issues, use **Signaler un problème** (Report a problem) in Gabio
-or open an **Issue** in this repository. Include your operating system, app
-version, filename and exact message. Review diagnostics before sharing them;
-do not include Apple credentials, Sync codes or private addon URLs. An explicit
-malware or modified-file detection needs a separate examination from a simple
-reputation warning.
-
-## Apple beta checks and limitations
-
-The previous-version evidence below remains historical. It does not automatically qualify Apple 1.6.2/build17; this version’s checks and limits are described in [its release notes](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.6.2).
-
-Apple 1.6.2 was cross-compiled and inspected locally with the
-official Apple SDKs. The new Mac executables have not been run on macOS, and no
-new physical iPhone/iPad test is claimed. Validation remains private.
-
-The guides, Windows 4.1.0, Android 2.1.0 and Mac 1.1.0 retain French / English support. iOS 1.1.0/build9 received limited manual acceptance on the test iPad on 2026-10-17: update with data preserved, Cinemeta New / Show titles, and the player actions actually listed in the release notes. Full automated iPhone/iPad suites are not qualified for this build. No additional physical iPhone acceptance is implied.
-
-For iOS 0.1.0/build3, the test iPad passed update, design, film/episode playback
-and resume, integrated subtitles, controls hiding, library management, rooms,
-remote and Sync checks. Its fifteen scenarios pass on each simulator family.
-These historical results do not qualify iOS 1.1.0/build9.
-
-Mac 1.1.0 passes native checks on two macOS 15.7.9 hosts, Apple Silicon and
-Intel: playback, menus, offline playback, full screen, minimize/restore, PiP and
-returning to the player after using another app. These journeys preserve the
-position and tracks using a test profile and synthetic videos. They do not
-validate macOS 13 or a user’s Mac. Gatekeeper when opening the downloaded ZIP on
-a user’s Mac remains to be checked; TV, HDR/multichannel audio and long transfers
-retain their hardware-validation limits.
-
-Limits are described in the [Mac 1.1.0 notes](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.1.0) and
-[iOS 1.1.0/build9 notes](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.1.0). Native-library licences
-accompany the apps.
-
-Download from this public repository and check the
-[Apple 1.6.2 SHA-256 checksums](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/SHA256SUMS-Apple.txt).
-Windows and Android retain their separate channels and Windows remains the global Latest release. The Apple channel and AltStore source describe only this verified Apple prerelease. This public repository contains binaries, guides and download metadata, not application sources, user data or diagnostic logs.
+iOS and iPadOS can suspend a transfer when you leave Gabio or lock the screen. Check that the download finished before travelling.
