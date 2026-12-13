@@ -11,24 +11,24 @@ Gabio is a movie and series player for computers, phones and tablets. Resume a v
 
 | Device | File to download | Guide |
 | --- | --- | --- |
-| Windows | [6.0.1 installer](https://github.com/GabGaabS/gabio-release/releases/download/v6.0.1/Gabio-Setup-6.0.1.exe) | [Windows](#install-on-windows) |
+| Windows | [6.0.2 installer](https://github.com/GabGaabS/gabio-release/releases/download/v6.0.2/Gabio-Setup-6.0.2.exe) | [Windows](#install-on-windows) |
 | Android 13 or later | [3.0.1 ARM64 APK](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-arm64-v8a.apk) for most phones or [3.0.1 universal APK](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-universal.apk) if unsure | [Android](#install-on-android) |
 | Mac with macOS 13 or later | Preview 1.6.2 for [Apple silicon](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-arm64.zip) or [Intel](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-x64.zip) | [Mac](#install-on-mac) |
 | iPhone or iPad | [Preview 1.6.2, build 17](#install-on-iphone-or-ipad) requires personal signing. **Skip on iOS or iPadOS 17.** | [AltStore Classic](#install-on-iphone-or-ipad) |
 
 [Play your first video](#play-your-first-video) · [Pick up where you left off](#pick-up-where-you-left-off) · [Watch together](#watch-together) · [Troubleshooting](#troubleshooting) · [Report a problem](#report-a-problem)
 
-Use the [Windows](https://github.com/GabGaabS/gabio-release/releases/tag/v6.0.1), [Android](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.0.1) or [Apple](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.6.2) release page for notes and files. GitHub’s **Latest** label follows Windows. The application source code is private.
+Use the [Windows](https://github.com/GabGaabS/gabio-release/releases/tag/v6.0.2), [Android](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.0.1) or [Apple](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.6.2) release page for notes and files. GitHub’s **Latest** label follows Windows. The application source code is private.
 
 ## Install on Windows
 
-**Already using Gabio 6.0.0 or 5.0.1?** Go to **Settings → Updates → Check for an update**. Download 6.0.1, then choose the option to install and restart. You can update directly from either version.
+**Already using Gabio 6.0.1, 6.0.0 or 5.0.1?** Go to **Settings → Updates → Check for an update**. Download 6.0.2, then choose the option to install and restart. You can update directly from any of these versions.
 
 If Gabio still says you are up to date, check again in a few minutes or run the installer over your current copy. Keep the existing installation to preserve your library and settings.
 
 ### First installation
 
-1. Download **Gabio-Setup-6.0.1.exe** from the table above. Gabio uses the `.blockmap` and `latest.yml` files for automatic updates. You only need the EXE.
+1. Download **Gabio-Setup-6.0.2.exe** from the table above. Gabio uses the `.blockmap` and `latest.yml` files for automatic updates. You only need the EXE.
 2. Close Gabio if it is running. Open the installer, follow the prompts and launch Gabio.
 
 ### If you see “Windows protected your PC”
@@ -38,8 +38,8 @@ If Gabio still says you are up to date, check again in a few minutes or run the 
 *French example from the [University of Lausanne IT Centre](https://wiki.unil.ch/ci/uploads/images/gallery/2025-07/smartscreen1.png).*
 
 1. **Read the warning.** If Windows detects malware, select **Don’t run**. Keep Microsoft Defender enabled.
-2. For an unrecognized app, choose **More info** to check the file and publisher. The expected filename is **Gabio-Setup-6.0.1.exe**. The installer is unsigned, so Windows may show **Unknown publisher**.
-3. Check that the installer came from the [official 6.0.1 release](https://github.com/GabGaabS/gabio-release/releases/tag/v6.0.1). Only choose **Run anyway** if available and you trust this file and accept the risk. If in doubt, cancel. If Windows blocks the app, respect that decision. [Microsoft’s SmartScreen guide](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation).
+2. For an unrecognized app, choose **More info** to check the file and publisher. The expected filename is **Gabio-Setup-6.0.2.exe**. The installer is unsigned, so Windows may show **Unknown publisher**.
+3. Check that the installer came from the [official 6.0.2 release](https://github.com/GabGaabS/gabio-release/releases/tag/v6.0.2). Only choose **Run anyway** if available and you trust this file and accept the risk. If in doubt, cancel. If Windows blocks the app, respect that decision. [Microsoft’s SmartScreen guide](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation).
 
 <details>
 <summary>Check the downloaded file with PowerShell</summary>
@@ -47,13 +47,13 @@ If Gabio still says you are up to date, check again in a few minutes or run the 
 In File Explorer, open the folder containing the installer. Right-click a blank area, choose **Open in Terminal**, and run this command in PowerShell.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Gabio-Setup-6.0.1.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Gabio-Setup-6.0.2.exe
 ```
 
-The **Hash** column should match the value below for 6.0.1. Letter case does not matter. If the value differs, leave the file closed.
+The **Hash** column should match the value below for 6.0.2. Letter case does not matter. If the value differs, leave the file closed.
 
 ```text
-B3920B70A6F86B048911D378F2DD34DFFC7B3F0AA94C46AC43FD38D3747C1268
+FCAEF53F624934BE6E7EB5ED01F06BB192D53B80F7CAF4A2B5EFC1A8499D9304
 ```
 
 </details>
@@ -116,13 +116,13 @@ To continue on another device, use **Settings → Profile and synchronization** 
 | A title has no sources | Check that your addon is enabled and configured. Retry the search on the title page if a provider timed out. |
 | A video is still loading | On Windows, select **Change source** while it opens. For a torrent, a peer must have the pieces you need. Try a different source if the first one stalls. |
 | The picture freezes while audio continues | Note the playback time and whether seeking triggered it. Try a different source or a lower resolution. Check the last incident in **Diagnostics and reports**. |
-| Subtitles stopped loading after a network interruption | On Android 3.0.1, keep the subtitle menu open when the connection returns or tap **Retry**. On Windows 6.0.1, restart the search from the subtitle menu. |
+| Subtitles stopped loading after a network interruption | On Android 3.0.1, keep the subtitle menu open when the connection returns or tap **Retry**. On Windows 6.0.2, restart the search from the subtitle menu. |
 | A downloaded video stops offline | Check whether the download finished. A partially cached copy may need a connection for the next segment. |
 | A friend is in the room but sees no video | Check that both devices selected the same episode and that each can open its own source. |
 
 ### Report a problem
 
-On **Windows 6.0.1**, go to **Settings → Diagnostics and reports**. On **Android 3.0.1**, use **Profile → Diagnostics and reports**.
+On **Windows 6.0.2**, go to **Settings → Diagnostics and reports**. On **Android 3.0.1**, use **Profile → Diagnostics and reports**.
 
 - To keep a local copy, use **Preview and save diagnostics** on Windows or **Save diagnostics** on Android. Review the file before sharing it. Detailed local logs may contain personal information.
 - To contact the team, select **Report a problem**. Choose a category, describe what you did and include any error code. Leave out passwords, room codes, Sync codes, private addon links and personal details.
