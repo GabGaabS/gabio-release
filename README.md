@@ -33,7 +33,7 @@ Si Gabio indique encore « Gabio est à jour », réessayez dans quelques minute
 
 <img src="https://wiki.unil.ch/ci/uploads/images/gallery/2025-07/smartscreen1.png" alt="Fenêtre bleue SmartScreen avec le lien Informations complémentaires encadré" width="370">
 
-*Exemple de l’alerte SmartScreen en français, illustré par le [Centre informatique de l’Université de Lausanne](https://wiki.unil.ch/ci/uploads/images/gallery/2025-07/smartscreen1.png).*
+*Exemple de l’alerte SmartScreen*
 
 1. **Lisez le message.** Si Windows indique qu’un logiciel malveillant a été détecté, choisissez **Ne pas exécuter**. Gardez Microsoft Defender activé.
 2. Si le message indique seulement que l’application est inconnue, cliquez sur **Informations complémentaires** pour afficher le nom du fichier et l’éditeur. Pour cette version, le fichier attendu est **Gabio-Setup-6.0.2.exe**. L’éditeur peut être indiqué comme inconnu car l’installateur est sans signature Windows.
