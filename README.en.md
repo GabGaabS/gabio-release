@@ -60,6 +60,8 @@ The **Hash** column should match the value below for 6.0.3. Letter case does not
 
 ## Install on Android
 
+The table links to the stable **3.0.1** release. The optional [3.0.2 preview](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.0.2) fixes a security issue in the download engine. It has been tested on an emulator. Testing on a physical phone is pending.
+
 1. Check **Settings → About phone → Android version**. Gabio 3.0.1 (build 45) requires Android 13 or later.
 2. Download one APK from the table. On most phones, choose **ARM64**. If your device is incompatible with that file, try the **universal APK**.
 3. Open the APK from **Downloads**. If prompted, [allow this browser or file manager to install apps](https://support.google.com/pixelphone/answer/7391672?hl=en). Confirm **Install** or **Update**. You can turn that permission off afterwards.
