@@ -1,6 +1,6 @@
 {
-  "versionName": "3.0.1",
-  "versionCode": 45,
-  "stable": true,
-  "releaseUrl": "https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.0.1"
+  "versionName": "3.0.2",
+  "versionCode": 46,
+  "stable": false,
+  "releaseUrl": "https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.0.2"
 }
