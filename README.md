@@ -60,6 +60,8 @@ Si le résultat diffère, n’ouvrez pas le fichier.
 
 ## Installer sur Android
 
+Le tableau propose la version stable **3.0.1**. La [préversion 3.0.2](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.0.2) corrige un problème de sécurité du moteur de téléchargement. Elle a été testée sur émulateur et reste à vérifier sur téléphone. Son installation est facultative.
+
 1. Vérifiez la version dans **Paramètres → À propos du téléphone → Version d’Android**. Il faut Android 13 ou plus récent.
 2. Téléchargez l’**APK ARM64** depuis ce guide. Un APK est un fichier d’installation Android. En cas d’incompatibilité avec le processeur, choisissez l’**APK universel**.
 3. Ouvrez le fichier depuis **Téléchargements**. Si Android demande l’autorisation [d’installer des applications depuis cette source](https://support.google.com/android/answer/9457058?hl=fr), accordez-la au navigateur ou au gestionnaire de fichiers utilisé. Vous pourrez la retirer après l’installation. Gardez Play Protect activé.
