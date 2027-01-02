@@ -8,13 +8,13 @@ Reprenez votre épisode sur le téléphone ou [regardez un film à distance entr
 
 ## Installer sur Windows
 
-[Téléchargez Gabio 6.1.0 pour Windows 64 bits](https://github.com/GabGaabS/gabio-release/releases/download/v6.1.0/Gabio-Setup-6.1.0.exe), puis ouvrez le fichier EXE. L’installateur est sans signature. [Vérifier le fichier et comprendre SmartScreen](GUIDE.md#installer-sur-windows).
+[Téléchargez Gabio 6.2.0 pour Windows 64 bits](https://github.com/GabGaabS/gabio-release/releases/download/v6.2.0/Gabio-Setup-6.2.0.exe), puis ouvrez le fichier EXE. L’installateur est sans signature. [Vérifier le fichier et comprendre SmartScreen](GUIDE.md#installer-sur-windows).
 
 ## Installer sur Android
 
 Sur Android 13 ou plus récent, ouvrez [l’APK stable 3.0.1](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-arm64-v8a.apk) et touchez **Installer**. [APK universel et aide](GUIDE.md#installer-sur-android).
 
-La [préversion 3.1.0](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.1.0) ajoute la recherche par acteur et réalisateur.
+La [préversion 3.2.0](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.2.0) permet de rechercher un acteur ou un réalisateur et d’installer les prochaines mises à jour depuis Gabio.
 
 ## Installer sur Mac
 

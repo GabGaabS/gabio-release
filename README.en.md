@@ -8,13 +8,13 @@ Pick up an episode on your phone or [start a watch party](GUIDE.en.md#watch-toge
 
 ## Install on Windows
 
-[Download Gabio 6.1.0 for 64-bit Windows](https://github.com/GabGaabS/gabio-release/releases/download/v6.1.0/Gabio-Setup-6.1.0.exe). Open the EXE and follow the prompts. The installer is unsigned. [Check the file and understand SmartScreen warnings](GUIDE.en.md#install-on-windows).
+[Download Gabio 6.2.0 for 64-bit Windows](https://github.com/GabGaabS/gabio-release/releases/download/v6.2.0/Gabio-Setup-6.2.0.exe). Open the EXE and follow the prompts. The installer is unsigned. [Check the file and understand SmartScreen warnings](GUIDE.en.md#install-on-windows).
 
 ## Install on Android
 
 On Android 13 or later, open the [stable 3.0.1 APK](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-arm64-v8a.apk) and tap **Install**. [Universal APK and setup help](GUIDE.en.md#install-on-android).
 
-The [3.1.0 preview](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.1.0) adds actor and director search.
+The [3.2.0 preview](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.2.0) lets you search for actors and directors and install future updates from Gabio.
 
 ## Install on Mac
 

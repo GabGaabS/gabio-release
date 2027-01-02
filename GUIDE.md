@@ -8,7 +8,7 @@ Les captures utilisent des données de démonstration. Certains menus varient se
 
 | Votre appareil | Fichier à choisir | Installation |
 | --- | --- | --- |
-| PC Windows 64 bits | [Windows 6.1.0 · EXE](https://github.com/GabGaabS/gabio-release/releases/download/v6.1.0/Gabio-Setup-6.1.0.exe) | [Guide Windows](#installer-sur-windows) |
+| PC Windows 64 bits | [Windows 6.2.0 · EXE](https://github.com/GabGaabS/gabio-release/releases/download/v6.2.0/Gabio-Setup-6.2.0.exe) | [Guide Windows](#installer-sur-windows) |
 | Android 13 ou plus récent | [Android 3.0.1 · ARM64](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-arm64-v8a.apk) pour la plupart des téléphones ou [APK universel](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-universal.apk) | [Guide Android](#installer-sur-android) |
 | Mac sous macOS 13 ou plus récent | Préversion 1.6.2 pour [puce Apple](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-arm64.zip) ou [Intel](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-x64.zip) | [Guide Mac](#installer-sur-mac) |
 | iPhone ou iPad | Préversion 1.6.2 avec signature personnelle. **Attendez sur iOS et iPadOS 17.** | [Guide AltStore Classic](#installer-sur-iphone-ou-ipad) |
@@ -16,17 +16,17 @@ Les captures utilisent des données de démonstration. Certains menus varient se
 > [!WARNING]
 > Sur **iOS 17 et iPadOS 17**, la préversion actuelle peut se fermer dès le lancement. Attendez la prochaine version, y compris pour une mise à jour. Les versions antérieures à 17 ne sont pas prises en charge.
 
-Les notes et fichiers officiels sont sur les pages [Windows](https://github.com/GabGaabS/gabio-release/releases/tag/v6.1.0), [Android](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.0.1) et [Apple](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.6.2). Le repère **Latest** de GitHub suit Windows. Le code de l’application reste privé.
+Les notes et fichiers officiels sont sur les pages [Windows](https://github.com/GabGaabS/gabio-release/releases/tag/v6.2.0), [Android](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.0.1) et [Apple](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.6.2). Le repère **Latest** de GitHub suit Windows. Le code de l’application reste privé.
 
 ## Installer sur Windows
 
-Pour mettre Gabio à jour, ouvrez **Paramètres → Mises à jour → Rechercher une mise à jour**. Choisissez **Télécharger 6.1.0**, puis **Installer et relancer**.
+Pour mettre Gabio à jour, ouvrez **Paramètres → Mises à jour → Rechercher une mise à jour**. Pour passer à la 6.2.0, choisissez **Télécharger 6.2.0**, puis **Installer et relancer**. Dès la mise à jour suivante, **Installer et relancer** suffit. Terminez votre lecture ou quittez la salle avant de relancer Gabio.
 
 Si Gabio indique encore « Gabio est à jour », réessayez dans quelques minutes. Vous pouvez aussi installer le fichier ci-dessous par-dessus la version actuelle. Gardez votre installation pour conserver votre bibliothèque et vos réglages.
 
 ### Première installation
 
-1. Téléchargez [Gabio-Setup-6.1.0.exe](https://github.com/GabGaabS/gabio-release/releases/download/v6.1.0/Gabio-Setup-6.1.0.exe). Les fichiers `.blockmap` et `latest.yml` servent aux mises à jour automatiques. Seul l’EXE vous sera utile.
+1. Téléchargez [Gabio-Setup-6.2.0.exe](https://github.com/GabGaabS/gabio-release/releases/download/v6.2.0/Gabio-Setup-6.2.0.exe). Les fichiers `.blockmap` et `latest.yml` servent aux mises à jour automatiques. Seul l’EXE vous sera utile.
 2. Fermez Gabio s’il est ouvert. Dans **Téléchargements**, double-cliquez sur le fichier et suivez les étapes. Ouvrez ensuite Gabio depuis le menu **Démarrer**.
 
 ### Si Windows affiche « Windows a protégé votre ordinateur »
@@ -36,8 +36,8 @@ Si Gabio indique encore « Gabio est à jour », réessayez dans quelques minute
 *Exemple de l’alerte SmartScreen du [Centre informatique de l’Université de Lausanne](https://wiki.unil.ch/ci/uploads/images/gallery/2025-07/smartscreen1.png).*
 
 1. **Lisez le message.** Si Windows indique qu’un logiciel malveillant a été détecté, choisissez **Ne pas exécuter**. Gardez Microsoft Defender activé.
-2. Si le message indique seulement que l’application est inconnue, cliquez sur **Informations complémentaires** pour afficher le nom du fichier et l’éditeur. Pour cette version, le fichier attendu est **Gabio-Setup-6.1.0.exe**. L’éditeur peut être indiqué comme inconnu car l’installateur est sans signature Windows.
-3. Vérifiez que le fichier provient de la [publication officielle 6.1.0](https://github.com/GabGaabS/gabio-release/releases/tag/v6.1.0). Si vous avez confiance dans ce fichier et acceptez le risque, **Exécuter quand même** peut être proposé. En cas de doute, annulez. Si le bouton est absent, respectez le blocage de Windows. [À propos de SmartScreen chez Microsoft](https://learn.microsoft.com/fr-fr/windows/apps/package-and-deploy/smartscreen-reputation).
+2. Si le message indique seulement que l’application est inconnue, cliquez sur **Informations complémentaires** pour afficher le nom du fichier et l’éditeur. Pour cette version, le fichier attendu est **Gabio-Setup-6.2.0.exe**. L’éditeur peut être indiqué comme inconnu car l’installateur est sans signature Windows.
+3. Vérifiez que le fichier provient de la [publication officielle 6.2.0](https://github.com/GabGaabS/gabio-release/releases/tag/v6.2.0). Si vous avez confiance dans ce fichier et acceptez le risque, **Exécuter quand même** peut être proposé. En cas de doute, annulez. Si le bouton est absent, respectez le blocage de Windows. [À propos de SmartScreen chez Microsoft](https://learn.microsoft.com/fr-fr/windows/apps/package-and-deploy/smartscreen-reputation).
 
 <details>
 <summary>Vérifier le fichier téléchargé avec PowerShell</summary>
@@ -45,13 +45,13 @@ Si Gabio indique encore « Gabio est à jour », réessayez dans quelques minute
 Dans l’Explorateur, ouvrez le dossier contenant l’installateur. Faites un clic droit sur une zone vide et choisissez **Ouvrir dans le Terminal**. Dans PowerShell, collez cette commande et appuyez sur Entrée.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Gabio-Setup-6.1.0.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Gabio-Setup-6.2.0.exe
 ```
 
-La colonne **Hash** doit correspondre à cette valeur pour la 6.1.0, sans tenir compte des majuscules.
+La colonne **Hash** doit correspondre à cette valeur pour la 6.2.0, sans tenir compte des majuscules.
 
 ```text
-C94105A1DA42193C4D02A8A075413DF5F9AC071876A8F0E87F88F656EFC33219
+23E7E25FD2CC8A68FD8BDAE8BF4A9F4CD42B0F5D373E0A8054E00ED55F0BB2CA
 ```
 
 Si le résultat diffère, n’ouvrez pas le fichier.
@@ -60,12 +60,14 @@ Si le résultat diffère, n’ouvrez pas le fichier.
 
 ## Installer sur Android
 
-Les liens ci-dessous installent la version stable **3.0.1**. La [préversion 3.1.0](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.1.0) permet aussi la recherche par acteur et réalisateur. Elle inclut les correctifs de sécurité de la 3.0.2. Pour l’essayer, choisissez l’APK ARM64 sur la page de cette préversion.
+Les liens ci-dessous installent la version stable **3.0.1**. La [préversion 3.2.0](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.2.0) permet aussi la recherche par acteur et réalisateur. Elle inclut les correctifs de sécurité de la 3.0.2. Pour l’essayer, choisissez l’APK ARM64 sur la page de cette préversion.
 
 1. Vérifiez la version dans **Paramètres → À propos du téléphone → Version d’Android**. Il faut Android 13 ou plus récent.
 2. Téléchargez l’[APK ARM64](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-arm64-v8a.apk). Un APK est un fichier d’installation Android. En cas d’incompatibilité avec le processeur, choisissez l’[APK universel](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-universal.apk).
 3. Ouvrez le fichier depuis **Téléchargements**. Si Android demande l’autorisation [d’installer des applications depuis cette source](https://support.google.com/android/answer/9457058?hl=fr), accordez-la au navigateur ou au gestionnaire de fichiers utilisé. Vous pourrez la retirer après l’installation. Gardez Play Protect activé.
 4. Appuyez sur **Installer** ou **Mettre à jour**. Pour la suite, utilisez **Profil → Mises à jour**.
+
+À partir de la préversion 3.2.0, touchez **Installer** dans Gabio pour récupérer la prochaine version. Si Android le demande, autorisez Gabio à installer des applications, puis confirmez la mise à jour.
 
 **« Application non installée »**. Vérifiez la version d’Android, l’espace libre et le fichier choisi. Si une mise à jour est refusée, gardez votre installation et relevez le message exact. Désinstaller Gabio ou effacer ses données peut supprimer la bibliothèque et les téléchargements.
 
@@ -100,7 +102,7 @@ Sur Windows, **Choisir un fichier local** ouvre une vidéo de votre PC. Sinon, f
 
 ## Voir les films d’un réalisateur ou d’un acteur
 
-Sur Windows 6.1.0 ou dans la préversion Android 3.1.0, sélectionnez **Personnes** dans la barre de recherche du PC ou dans **Découvrir** sur Android. Saisissez un nom puis validez. Pour distinguer les homonymes, regardez le film et, si elle apparaît, l’année de naissance.
+Sur Windows 6.2.0 ou dans la préversion Android 3.2.0, sélectionnez **Personnes** dans la barre de recherche du PC ou dans **Découvrir** sur Android. Saisissez un nom puis validez. Pour distinguer les homonymes, regardez le film et, si elle apparaît, l’année de naissance.
 
 <img loading="lazy" decoding="async" src="assets/guide/gabio-personnes.png" width="1281" alt="Recherche de Nolan sur PC avec un film et une année de naissance pour chacun des quatre résultats">
 
@@ -214,15 +216,15 @@ Sur iPhone et iPad, iOS peut suspendre le transfert lorsque vous quittez Gabio o
 | « Métadonnées torrent indisponibles dans le délai imparti » | Gabio n’a pas reçu à temps la liste des fichiers de cette source. Réessayez ou choisissez une autre source sans fermer l’application. |
 | La vidéo charge indéfiniment | Sur Windows, choisissez **Changer de source** pendant le chargement. Le nombre de personnes connectées ne garantit pas la disponibilité du passage demandé. |
 | Le son continue mais l’image se fige | Notez le minutage et le dernier geste effectué. Essayez une résolution plus basse ou une autre source. Consultez le dernier incident dans **Diagnostic et signalement**. |
-| Impossible d’avancer ou de reculer sur PC | Installez la version 6.1.0 et rouvrez la vidéo. Si Gabio indique `GAB_PLAY_TIMEOUT`, le début du fichier reste indisponible. Cliquez sur **Réessayer** ou **Changer de source**. |
-| Les sous-titres manquent après une coupure | Sur Android 3.0.1, laissez le menu ouvert au retour du réseau ou touchez **Réessayer**. Sur Windows 6.1.0, relancez la recherche dans le menu des sous-titres. |
+| Impossible d’avancer ou de reculer sur PC | Installez la version 6.2.0 et rouvrez la vidéo. Si Gabio indique `GAB_PLAY_TIMEOUT`, le début du fichier reste indisponible. Cliquez sur **Réessayer** ou **Changer de source**. |
+| Les sous-titres manquent après une coupure | Sur Android 3.0.1, laissez le menu ouvert au retour du réseau ou touchez **Réessayer**. Sur Windows 6.2.0, relancez la recherche dans le menu des sous-titres. |
 | La lecture hors connexion s’interrompt | Vérifiez que le téléchargement est terminé. Avec un cache partiel, la suite peut nécessiter une connexion. |
 | Mon ami rejoint la salle sans voir la vidéo | Vérifiez que vous avez choisi le même épisode et que chacun peut lire sa source sur son appareil. |
 | Le rapport reste sans confirmation | Conservez une copie locale du diagnostic et le code affiché. Vérifiez la connexion avant de réessayer. |
 
 ## Signaler un problème
 
-Sur **Windows 6.1.0**, ouvrez **Paramètres → Diagnostic et signalement**. Sur **Android 3.0.1**, allez dans **Profil → Diagnostic et signalement**.
+Sur **Windows 6.2.0**, ouvrez **Paramètres → Diagnostic et signalement**. Sur **Android 3.0.1**, allez dans **Profil → Diagnostic et signalement**.
 
 - Pour garder une copie, choisissez **Voir et enregistrer le diagnostic** sur Windows ou **Enregistrer le diagnostic** sur Android. Les journaux détaillés peuvent contenir des informations personnelles. Relisez le fichier avant de le partager.
 - Pour demander de l’aide, choisissez **Signaler un problème**. Décrivez le dernier geste, ce que vous avez observé et le code d’erreur. Évitez les mots de passe, les codes privés et les liens de configuration d’addons.
