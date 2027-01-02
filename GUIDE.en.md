@@ -9,24 +9,24 @@
 
 | Device | File to download | Guide |
 | --- | --- | --- |
-| Windows | [6.2.0 installer](https://github.com/GabGaabS/gabio-release/releases/download/v6.2.0/Gabio-Setup-6.2.0.exe) | [Windows](#install-on-windows) |
+| Windows | [6.3.0 installer](https://github.com/GabGaabS/gabio-release/releases/download/v6.3.0/Gabio-Setup-6.3.0.exe) | [Windows](#install-on-windows) |
 | Android 13 or later | [3.0.1 ARM64 APK](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-arm64-v8a.apk) for most phones or [3.0.1 universal APK](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-universal.apk) if unsure | [Android](#install-on-android) |
 | Mac with macOS 13 or later | Preview 1.6.2 for [Apple silicon](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-arm64.zip) or [Intel](https://github.com/GabGaabS/gabio-release/releases/download/apple-v1.6.2/Gabio-macOS-1.6.2-x64.zip) | [Mac](#install-on-mac) |
 | iPhone or iPad | [Preview 1.6.2, build 17](#install-on-iphone-or-ipad) requires personal signing. **Skip on iOS or iPadOS 17.** | [AltStore Classic](#install-on-iphone-or-ipad) |
 
 [Play your first video](#play-your-first-video) · [Pick up where you left off](#pick-up-where-you-left-off) · [Watch together](#watch-together) · [Troubleshooting](#troubleshooting) · [Report a problem](#report-a-problem)
 
-Use the [Windows](https://github.com/GabGaabS/gabio-release/releases/tag/v6.2.0), [Android](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.0.1) or [Apple](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.6.2) release page for notes and files. GitHub’s **Latest** label follows Windows. The application source code is private.
+Use the [Windows](https://github.com/GabGaabS/gabio-release/releases/tag/v6.3.0), [Android](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.0.1) or [Apple](https://github.com/GabGaabS/gabio-release/releases/tag/apple-v1.6.2) release page for notes and files. GitHub’s **Latest** label follows Windows. The application source code is private.
 
 ## Install on Windows
 
-To update Gabio, go to **Settings → Updates → Check for an update**. Download 6.2.0, then select **Install and restart**. For future updates, just select **Install and restart**. Finish playback or leave your watch party before restarting Gabio.
+Finish playback or leave your room, then go to **Settings → Updates → Check for an update**. On 6.2.0, select **Install and restart** to update to 6.3.0. Older versions may ask you to select **Download 6.3.0** first.
 
 If Gabio still says you are up to date, check again in a few minutes or run the installer over your current copy. Keep the existing installation to preserve your library and settings.
 
 ### First installation
 
-1. Download [Gabio-Setup-6.2.0.exe](https://github.com/GabGaabS/gabio-release/releases/download/v6.2.0/Gabio-Setup-6.2.0.exe). Gabio uses the `.blockmap` and `latest.yml` files for automatic updates. You only need the EXE.
+1. Download [Gabio-Setup-6.3.0.exe](https://github.com/GabGaabS/gabio-release/releases/download/v6.3.0/Gabio-Setup-6.3.0.exe). Gabio uses the `.blockmap` and `latest.yml` files for automatic updates. You only need the EXE.
 2. Close Gabio if it is running. Open the installer, follow the prompts and launch Gabio.
 
 ### If you see “Windows protected your PC”
@@ -36,8 +36,8 @@ If Gabio still says you are up to date, check again in a few minutes or run the 
 *French example from the [University of Lausanne IT Centre](https://wiki.unil.ch/ci/uploads/images/gallery/2025-07/smartscreen1.png).*
 
 1. **Read the warning.** If Windows detects malware, select **Don’t run**. Keep Microsoft Defender enabled.
-2. For an unrecognized app, choose **More info** to check the file and publisher. The expected filename is **Gabio-Setup-6.2.0.exe**. The installer is unsigned, so Windows may show **Unknown publisher**.
-3. Check that the installer came from the [official 6.2.0 release](https://github.com/GabGaabS/gabio-release/releases/tag/v6.2.0). Only choose **Run anyway** if available and you trust this file and accept the risk. If in doubt, cancel. If Windows blocks the app, respect that decision. [Microsoft’s SmartScreen guide](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation).
+2. For an unrecognized app, choose **More info** to check the file and publisher. The expected filename is **Gabio-Setup-6.3.0.exe**. The installer is unsigned, so Windows may show **Unknown publisher**.
+3. Check that the installer came from the [official 6.3.0 release](https://github.com/GabGaabS/gabio-release/releases/tag/v6.3.0). Only choose **Run anyway** if available and you trust this file and accept the risk. If in doubt, cancel. If Windows blocks the app, respect that decision. [Microsoft’s SmartScreen guide](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation).
 
 <details>
 <summary>Check the downloaded file with PowerShell</summary>
@@ -45,20 +45,20 @@ If Gabio still says you are up to date, check again in a few minutes or run the 
 In File Explorer, open the folder containing the installer. Right-click a blank area, choose **Open in Terminal**, and run this command in PowerShell.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Gabio-Setup-6.2.0.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Gabio-Setup-6.3.0.exe
 ```
 
-The **Hash** column should match the value below for 6.2.0. Letter case does not matter. If the value differs, leave the file closed.
+The **Hash** column should match the value below for 6.3.0. Letter case does not matter. If the value differs, leave the file closed.
 
 ```text
-23E7E25FD2CC8A68FD8BDAE8BF4A9F4CD42B0F5D373E0A8054E00ED55F0BB2CA
+C4E07A7772C553EC6E99A86FC857EEC6566909925C28428D2367EEDDA8E718EA
 ```
 
 </details>
 
 ## Install on Android
 
-The links below install the stable **3.0.1** release. The optional [3.2.0 preview](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.2.0) adds actor and director search and includes the security fixes from 3.0.2. To try it, select the ARM64 APK on the preview release page.
+The steps below install the stable **3.0.1** release. To try the new [Friends](#invite-a-friend) screen, choose the ARM64 APK on the [optional 3.3.0 preview page (build 50)](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.3.0) instead. It includes the security fixes from 3.0.2.
 
 1. Check **Settings → About phone → Android version**. Gabio 3.0.1 (build 45) requires Android 13 or later.
 2. On most phones, download the [ARM64 APK](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-arm64-v8a.apk). If your device is incompatible with that file, try the [universal APK](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-universal.apk).
@@ -66,7 +66,7 @@ The links below install the stable **3.0.1** release. The optional [3.2.0 previe
 
 The official APK is signed and distributed outside Google Play. Keep Play Protect enabled. If Android rejects the update, keep the exact message and filename. Avoid uninstalling or clearing app data. For later versions, check **Profile → Updates**.
 
-Starting with the 3.2.0 preview, tap **Install** in Gabio to get the next update. If prompted, allow Gabio to install apps, then confirm the update in Android.
+If you’re already on the **3.2.0 preview**, open **Profile → Updates** and tap **Install** to update to 3.3.0. If prompted, allow Gabio to install apps, then confirm the update in Android.
 
 ### Android installation warnings
 
@@ -123,13 +123,22 @@ To cast from Windows, connect your PC and compatible TV to the same local networ
 2. Select **Create a room**. Share the **room code** privately with your friend. Keep your device pairing and Sync codes to yourself.
 3. Your friend selects **Watch together → Join with a code**. Each of you chooses a source for the same movie or episode. The room synchronizes playback controls. Each device plays its own copy.
 
-You can also add a contact in **Friends** and invite them to the room. Your friend needs to open Gabio to receive the invitation.
-
 <img loading="lazy" decoding="async" src="assets/guide/gabio-ensemble.png" alt="Windows Watch together menu with separate options to create or join a room" width="800">
+
+### Invite a friend
+
+On **Windows 6.3.0** and the **Android 3.3.0 preview**, you can invite someone without sending a room code every time.
+
+1. Open **Friends** and enable invitations if prompted. Select **Add** (or **+** on small screens), copy **My friend code** and share it privately with your friend.
+2. Your friend opens **Friends → Add**, pastes your code and selects **Send request**. Open **Requests → Received** and select **Accept**. Requests you send appear under **Sent**.
+3. Search for your friend by name. You can leave out accents. Open **⋯** next to their name and select **Add to favourites** (**Add to favorites** on Android) to keep them at the top of the list on this device.
+4. Select **Invite**. If you have no room yet, select **Create and invite**. In an existing room, only the host can invite people.
+
+Your friend has **15 minutes** to open **Friends** and select **Join** at the top of the list. On Android, keep Gabio in the foreground to receive invitations.
 
 ## Explore a filmography
 
-Select **People** in the Windows 6.2.0 search bar or under **Discover** in the Android 3.2.0 preview. Type a name, then submit. Look at the example film and birth year, when available, to tell people with the same name apart.
+Select **People** in the Windows 6.3.0 search bar or under **Discover** in the Android 3.3.0 preview. Type a name, then submit. Look at the example film and birth year, when available, to tell people with the same name apart.
 
 <img loading="lazy" decoding="async" src="assets/guide/gabio-personnes.png" width="1281" alt="Windows search for Nolan with four results showing a film and birth year for each person">
 
@@ -147,15 +156,16 @@ The list covers released films on Wikidata with an IMDb ID. Credits may be incom
 | Torrent metadata timed out | Gabio could not get a file list in time. Retry or switch sources. |
 | A video is still loading | On Windows, select **Change source** while it opens. For a torrent, a peer must have the pieces you need. Try a different source if the first one stalls. |
 | The picture freezes while audio continues | Note the playback time and whether seeking triggered it. Try a different source or a lower resolution. Check the last incident in **Diagnostics and reports**. |
-| Cannot skip forward or back on Windows | Update to 6.2.0 and reopen the video. If you see `GAB_PLAY_TIMEOUT`, the start of the file is still unavailable. Retry or choose another source. |
-| Subtitles stopped loading after a network interruption | On Android 3.0.1, keep the subtitle menu open when the connection returns or tap **Retry**. On Windows 6.2.0, restart the search from the subtitle menu. |
+| Cannot skip forward or back on Windows | Update to 6.3.0 and reopen the video. If you see `GAB_PLAY_TIMEOUT`, the start of the file is still unavailable. Retry or choose another source. |
+| Subtitles stopped loading after a network interruption | On Android 3.0.1, keep the subtitle menu open when the connection returns or tap **Retry**. On Windows 6.3.0, restart the search from the subtitle menu. |
 | A downloaded video stops offline | Check whether the download finished. A partially cached copy may need a connection for the next segment. |
+| My friend can’t see the invitation | Check that the friend request was accepted. Keep Gabio open and look at the top of the Friends list. After 15 minutes, the host can send another invitation. |
 | A friend is in the room but sees no video | Check that both devices selected the same episode and that each can open its own source. |
 | No report confirmation | Save your diagnostics locally, note the error code and check your connection before retrying. |
 
 ### Report a problem
 
-On **Windows 6.2.0**, go to **Settings → Diagnostics and reports**. On **Android 3.0.1**, use **Profile → Diagnostics and reports**.
+On **Windows 6.3.0**, go to **Settings → Diagnostics and reports**. On **Android 3.0.1**, use **Profile → Diagnostics and reports**.
 
 - To keep a local copy, use **Preview and save diagnostics** on Windows or **Save diagnostics** on Android. Review the file before sharing it. Detailed local logs may contain personal information.
 - To contact the team, select **Report a problem**. Choose a category, describe what you did and include any error code. Leave out passwords, room codes, Sync codes, private addon links and personal details.

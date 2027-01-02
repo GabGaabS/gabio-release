@@ -8,13 +8,13 @@ Reprenez votre épisode sur le téléphone ou [regardez un film à distance entr
 
 ## Installer sur Windows
 
-[Téléchargez Gabio 6.2.0 pour Windows 64 bits](https://github.com/GabGaabS/gabio-release/releases/download/v6.2.0/Gabio-Setup-6.2.0.exe), puis ouvrez le fichier EXE. L’installateur est sans signature. [Vérifier le fichier et comprendre SmartScreen](GUIDE.md#installer-sur-windows).
+[Téléchargez Gabio 6.3.0 pour Windows 64 bits](https://github.com/GabGaabS/gabio-release/releases/download/v6.3.0/Gabio-Setup-6.3.0.exe), puis ouvrez le fichier EXE. L’installateur est sans signature. [Vérifier le fichier et comprendre SmartScreen](GUIDE.md#installer-sur-windows).
 
 ## Installer sur Android
 
 Sur Android 13 ou plus récent, ouvrez [l’APK stable 3.0.1](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-arm64-v8a.apk) et touchez **Installer**. [APK universel et aide](GUIDE.md#installer-sur-android).
 
-La [préversion 3.2.0](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.2.0) permet de rechercher un acteur ou un réalisateur et d’installer les prochaines mises à jour depuis Gabio.
+La [préversion facultative 3.3.0 (50)](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.3.0) ajoute les favoris dans **Amis**. Vous pouvez aussi chercher un acteur ou un réalisateur dans **Découvrir**.
 
 ## Installer sur Mac
 
@@ -34,6 +34,7 @@ Dans la recherche, choisissez **Personnes** et saisissez le nom d’un acteur ou
 
 ## De la première séance au prochain épisode
 
+- [Invitez un ami](GUIDE.md#inviter-un-ami) depuis votre liste. Gabio vous propose de créer la salle si vous n’en avez pas encore.
 - [Choisissez votre vidéo](GUIDE.md#lancer-un-film-ou-un-épisode), la langue et les sous-titres. Les extensions compatibles Stremio peuvent compléter vos sources.
 - [Suivez vos séries et animés](GUIDE.md#reprendre-la-lecture-et-suivre-une-série). La cloche active les alertes pour chaque série.
 - [Reprenez sur un autre appareil](GUIDE.md#reprendre-la-lecture-et-suivre-une-série) avec la synchronisation facultative ou téléchargez un épisode pour le trajet.

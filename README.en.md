@@ -8,13 +8,13 @@ Pick up an episode on your phone or [start a watch party](GUIDE.en.md#watch-toge
 
 ## Install on Windows
 
-[Download Gabio 6.2.0 for 64-bit Windows](https://github.com/GabGaabS/gabio-release/releases/download/v6.2.0/Gabio-Setup-6.2.0.exe). Open the EXE and follow the prompts. The installer is unsigned. [Check the file and understand SmartScreen warnings](GUIDE.en.md#install-on-windows).
+[Download Gabio 6.3.0 for 64-bit Windows](https://github.com/GabGaabS/gabio-release/releases/download/v6.3.0/Gabio-Setup-6.3.0.exe). Open the EXE and follow the prompts. The installer is unsigned. [Check the file and understand SmartScreen warnings](GUIDE.en.md#install-on-windows).
 
 ## Install on Android
 
 On Android 13 or later, open the [stable 3.0.1 APK](https://github.com/GabGaabS/gabio-release/releases/download/android-v3.0.1/Gabio-Android-3.0.1-arm64-v8a.apk) and tap **Install**. [Universal APK and setup help](GUIDE.en.md#install-on-android).
 
-The [3.2.0 preview](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.2.0) lets you search for actors and directors and install future updates from Gabio.
+The [optional 3.3.0 preview (build 50)](https://github.com/GabGaabS/gabio-release/releases/tag/android-v3.3.0) lets you pin friends to the top of your list. You can also search for actors and directors in **Discover**.
 
 ## Install on Mac
 
@@ -34,6 +34,7 @@ Select **People** in the search bar and enter an actor’s or director’s name.
 
 ## From movie night to the next episode
 
+- [Invite a friend](GUIDE.en.md#invite-a-friend) from your list. Gabio offers to create a room if you don’t have one yet.
 - [Pick a video](GUIDE.en.md#play-your-first-video), audio track and subtitles. Compatible Stremio addons can provide extra sources.
 - [Track TV shows and anime](GUIDE.en.md#pick-up-where-you-left-off). Use the bell to turn episode alerts on or off for each show.
 - [Resume on another device](GUIDE.en.md#pick-up-where-you-left-off) with optional sync or download an episode before a trip.
