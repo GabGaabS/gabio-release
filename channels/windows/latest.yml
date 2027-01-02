@@ -1,13 +1,13 @@
 {
-  "version": "6.1.0",
+  "version": "6.2.0",
   "files": [
     {
-      "url": "https://github.com/GabGaabS/gabio-release/releases/download/v6.1.0/Gabio-Setup-6.1.0.exe",
-      "sha512": "B9NjWdbrvJn7nUeBKshkRv/ipg9YIvBbFmXx4yL/fcp7Gip92snWdY55cDXvSacVNhkUsAtQB8ZzeGaHw897zg==",
-      "size": 210083288
+      "url": "https://github.com/GabGaabS/gabio-release/releases/download/v6.2.0/Gabio-Setup-6.2.0.exe",
+      "sha512": "NzQkVF74ZrTDTImZzEfkUik5/PIt8u2GN+58We7tv8vDxKloENBITKmSPpEmQ1uwANh25Xus8WriE+kblYvf7Q==",
+      "size": 210084517
     }
   ],
-  "path": "https://github.com/GabGaabS/gabio-release/releases/download/v6.1.0/Gabio-Setup-6.1.0.exe",
-  "sha512": "B9NjWdbrvJn7nUeBKshkRv/ipg9YIvBbFmXx4yL/fcp7Gip92snWdY55cDXvSacVNhkUsAtQB8ZzeGaHw897zg==",
-  "releaseDate": "2027-01-02T00:37:27.742Z"
+  "path": "https://github.com/GabGaabS/gabio-release/releases/download/v6.2.0/Gabio-Setup-6.2.0.exe",
+  "sha512": "NzQkVF74ZrTDTImZzEfkUik5/PIt8u2GN+58We7tv8vDxKloENBITKmSPpEmQ1uwANh25Xus8WriE+kblYvf7Q==",
+  "releaseDate": "2027-01-02T01:19:36.072Z"
 }
